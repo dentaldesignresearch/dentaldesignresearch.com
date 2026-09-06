@@ -550,4 +550,79 @@
 <script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
 <!-- End Brevo Form (footer) -->
 
+<!-- Google Analytics interaction events -->
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    function trackEvent(name, parameters) {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', name, parameters || {});
+      }
+    }
+
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest('a[href]');
+      if (!link) return;
+
+      var href = link.getAttribute('href');
+      var location = link.closest('nav') ? 'navigation' :
+        link.closest('footer') ? 'footer' : 'page';
+
+      if (href === '#survey' || href === 'index.html#survey') {
+        trackEvent('cta_click', {
+          cta_name: 'survey_status',
+          cta_location: location
+        });
+      } else if (href === '#results' || href === 'index.html#results') {
+        trackEvent('cta_click', {
+          cta_name: 'research_results',
+          cta_location: location
+        });
+      } else if (href.indexOf('mailto:') === 0) {
+        trackEvent('email_click', { link_location: location });
+      } else if (/^(privacy-policy|terms-of-service|research-ethics)\.html/.test(href)) {
+        trackEvent('legal_page_click', {
+          page_name: href.replace('.html', ''),
+          link_location: location
+        });
+      }
+    });
+
+    var emailInput = document.getElementById('EMAIL');
+    var formStarted = false;
+    if (emailInput) {
+      emailInput.addEventListener('input', function () {
+        if (formStarted) return;
+        formStarted = true;
+        trackEvent('results_form_start', { form_provider: 'brevo' });
+      });
+    }
+
+    var successMessage = document.getElementById('success-message');
+    var leadTracked = false;
+    if (successMessage) {
+      var trackSuccessfulSubscription = function () {
+        if (leadTracked || window.getComputedStyle(successMessage).display === 'none') return;
+        leadTracked = true;
+        trackEvent('generate_lead', { method: 'brevo' });
+      };
+
+      new MutationObserver(trackSuccessfulSubscription).observe(successMessage, {
+        attributes: true,
+        attributeFilter: ['class', 'style']
+      });
+      trackSuccessfulSubscription();
+    }
+
+    var surveySection = document.getElementById('survey');
+    if (surveySection && 'IntersectionObserver' in window) {
+      var surveyObserver = new IntersectionObserver(function (entries) {
+        if (!entries[0].isIntersecting) return;
+        trackEvent('survey_status_view', { survey_status: 'closed' });
+        surveyObserver.disconnect();
+      }, { threshold: 0.5 });
+      surveyObserver.observe(surveySection);
+    }
+  });
+</script>
+
 </body></html>
