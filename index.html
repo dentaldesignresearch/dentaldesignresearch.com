@@ -31,6 +31,7 @@
 <meta name="twitter:image" content="https://dentaldesignresearch.com/og-image.jpg" />
 
 <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg">
+<link rel="preload" href="./assets/fonts/QGYvz_MVcBeNP4NJtEtq.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="./assets/css/fonts.css" />
 <link rel="stylesheet" href="./assets/css/site.css" />
 <style>
@@ -39,12 +40,6 @@
         }
         .dark .hero-gradient {
             background: linear-gradient(180deg, #1E3A8A 0%, #0F172A 100%)
-        }
-        .dental-waves {
-            background-image: url(./assets/images/dental-waves.png);
-            background-size: cover;
-            background-position: center;
-            opacity: 0.15
         }
         .glass-card {
             background: rgba(255, 255, 255, 0.7);
@@ -62,7 +57,7 @@
 <!-- Begin Brevo Form (head) -->
 <style>
   @font-face {
-    font-display: block;
+    font-display: swap;
     font-family: Roboto;
     src: url(./assets/fonts/7529907e9eaf8ebb5220c5f9850e3811.woff2) format("woff2"),
          url(./assets/fonts/25c678feafdc175a70922a116c9be3e7.woff) format("woff");
@@ -153,7 +148,7 @@
 <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="flex justify-between items-center h-16">
 <div class="flex items-center gap-2">
-<span class="material-icons-round text-primary text-3xl">biotech</span>
+<img src="./assets/images/favicon.svg" alt="" width="32" height="32">
 <span class="font-display font-bold text-xl text-brand-dark dark:text-white tracking-tight">Dental Design Research</span>
 </div>
 <div class="hidden md:flex items-center space-x-8">
@@ -170,7 +165,6 @@
 </nav>
 <main>
 <section class="research-hero relative hero-gradient overflow-hidden pt-20 pb-24 md:pt-28 md:pb-32">
-<div class="absolute inset-0 dental-waves pointer-events-none"></div>
 <div class="research-hero-inner relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="research-hero-copy">
 <p class="inline-flex px-4 py-2 rounded-full bg-white/60 text-brand-dark text-xs font-bold uppercase tracking-wider mb-8">Research for digital dentistry</p>
@@ -178,12 +172,12 @@
 <p class="text-lg md:text-xl text-slate-600 dark:text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">We explore the workflows, tools, and challenges shaping dental design through the experiences of the professionals who use them.</p>
 <div class="hero-actions flex flex-col sm:flex-row gap-4"><a class="bg-primary text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-opacity-90 transition-all" href="#survey">Explore research <span aria-hidden="true">↗</span></a><a class="bg-white dark:bg-slate-800 text-brand-dark dark:text-white border border-brand-blue-soft dark:border-slate-700 px-8 py-4 rounded-xl font-bold text-lg hover:bg-slate-50 transition-all" href="#results">Get research updates</a></div>
 </div>
-<div class="research-hero-visual"><img class="research-hero-image" src="./assets/images/digital-dentistry-hero.webp" alt="Illustration of a digital dental model" width="1400" height="717" fetchpriority="high"/><div class="visual-note note-top" aria-hidden="true"><span class="note-dot"></span> REAL-WORLD INSIGHTS</div><div class="visual-note note-bottom" aria-hidden="true"><span class="note-icon">↗</span><span>Exploring how<br><strong>professionals work</strong></span></div></div>
+<div class="research-hero-visual"><img class="research-hero-image" src="./assets/images/digital-dentistry-hero.webp" srcset="./assets/images/digital-dentistry-hero-700.webp 700w, ./assets/images/digital-dentistry-hero-1000.webp 1000w, ./assets/images/digital-dentistry-hero.webp 1400w" sizes="(max-width: 767px) calc(100vw - 2rem), 45vw" alt="Illustration of a digital dental model" width="1400" height="717" fetchpriority="high"/><div class="visual-note note-top" aria-hidden="true"><span class="note-dot"></span> REAL-WORLD INSIGHTS</div><div class="visual-note note-bottom" aria-hidden="true"><span class="note-icon">↗</span><span>Exploring how<br><strong>professionals work</strong></span></div></div>
 </div><div class="hero-bottom max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><span>Independent research initiative</span><span>Made for the dental community</span></div></section>
 <section class="py-20 bg-white dark:bg-slate-900" id="survey"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 <div class="max-w-2xl mb-10"><p class="text-primary text-sm font-bold uppercase tracking-wider mb-3">Research library</p><h2 class="font-display text-3xl md:text-4xl font-bold text-brand-dark dark:text-white mb-4">Share your experience</h2><p class="text-lg text-slate-600 dark:text-slate-400">Your experience can help reveal the practical challenges dental professionals face. Choose a study and add your perspective.</p></div>
-<article class="survey-card bg-brand-dark text-white rounded-3xl p-8 md:p-12 mb-8"><div class="survey-card-copy max-w-3xl"><p class="text-sm font-bold uppercase tracking-wider text-blue-200 mb-4">Open survey · Dental labs &amp; clinics</p><h3 class="font-display text-3xl font-bold mb-4">Demand for Dental CAD Design Services</h3><p class="text-slate-300 text-lg mb-6">Tell us what your organization outsources, why it uses external designers, and what matters when choosing a provider.</p><p class="text-sm text-slate-300 mb-7">5 questions · Voluntary participation · Please do not include patient information</p><a class="inline-flex bg-white text-brand-dark px-7 py-3 rounded-xl font-bold hover:bg-slate-100 transition-all" href="https://forms.zohopublic.com/dentaldesignresearch/form/DemandforDentalCADDesignServices/formperma/dg3afnKJu30xHKugn2QIMtJYGlJxsu659IIpE360l8U" target="_blank" rel="noopener noreferrer">Share your experience <span class="sr-only">(opens Zoho Forms in a new tab)</span></a></div><div class="survey-card-visual"><img src="./assets/images/survey-dental-cad.webp" alt="" loading="lazy" decoding="async"></div></article>
-<article class="survey-card bg-brand-dark text-white rounded-3xl p-8 md:p-12 mb-8"><div class="survey-card-copy max-w-3xl"><p class="text-sm font-bold uppercase tracking-wider text-blue-200 mb-4">Open survey &middot; 3D workflows</p><h3 class="font-display text-3xl font-bold mb-4">How Dental Professionals Review and Share 3D Files</h3><p class="text-slate-300 text-lg mb-6">Help us understand the everyday challenges of viewing, sharing, and discussing dental models. Your perspective can help inform the development of tools for the dental community.</p><p class="text-sm text-slate-300 mb-7">7 questions &middot; Voluntary &middot; No name or email requested &middot; Please do not include patient information</p><a class="inline-flex bg-white text-brand-dark px-7 py-3 rounded-xl font-bold hover:bg-slate-100 transition-all" href="https://forms.zohopublic.com/dentaldesignresearch/form/HowDentalProfessionalsReviewandShare3DFiles/formperma/zNU3udFpcp6E35BamMtxmgdaKVQYx0EmZbA2SeFLIoc" target="_blank" rel="noopener noreferrer">Share your experience <span class="sr-only">(opens Zoho Forms in a new tab)</span></a><p class="text-sm text-slate-300 mt-5">Interested in the findings? <a class="underline" href="#results">Subscribe for research updates</a>. Subscription is separate from the survey.</p></div><div class="survey-card-visual"><img src="./assets/images/survey-3d-sharing.webp" alt="" loading="lazy" decoding="async"></div></article>
+<article class="survey-card bg-brand-dark text-white rounded-3xl p-8 md:p-12 mb-8"><div class="survey-card-copy max-w-3xl"><p class="text-sm font-bold uppercase tracking-wider text-blue-200 mb-4">Open survey · Dental labs &amp; clinics</p><h3 class="font-display text-3xl font-bold mb-4">Demand for Dental CAD Design Services</h3><p class="text-slate-300 text-lg mb-6">Tell us what your organization outsources, why it uses external designers, and what matters when choosing a provider.</p><p class="text-sm text-slate-300 mb-7">5 questions · Voluntary participation · Please do not include patient information</p><a class="inline-flex bg-white text-brand-dark px-7 py-3 rounded-xl font-bold hover:bg-slate-100 transition-all" href="https://forms.zohopublic.com/dentaldesignresearch/form/DemandforDentalCADDesignServices/formperma/dg3afnKJu30xHKugn2QIMtJYGlJxsu659IIpE360l8U" target="_blank" rel="noopener noreferrer">Share your experience <span class="sr-only">(opens Zoho Forms in a new tab)</span></a></div><div class="survey-card-visual"><img src="./assets/images/survey-dental-cad.webp" srcset="./assets/images/survey-dental-cad-560.webp 560w, ./assets/images/survey-dental-cad.webp 1000w" sizes="(max-width: 767px) calc(100vw - 6rem), 32vw" alt="" width="1000" height="563" loading="lazy" decoding="async"></div></article>
+<article class="survey-card bg-brand-dark text-white rounded-3xl p-8 md:p-12 mb-8"><div class="survey-card-copy max-w-3xl"><p class="text-sm font-bold uppercase tracking-wider text-blue-200 mb-4">Open survey &middot; 3D workflows</p><h3 class="font-display text-3xl font-bold mb-4">How Dental Professionals Review and Share 3D Files</h3><p class="text-slate-300 text-lg mb-6">Help us understand the everyday challenges of viewing, sharing, and discussing dental models. Your perspective can help inform the development of tools for the dental community.</p><p class="text-sm text-slate-300 mb-7">7 questions &middot; Voluntary &middot; No name or email requested &middot; Please do not include patient information</p><a class="inline-flex bg-white text-brand-dark px-7 py-3 rounded-xl font-bold hover:bg-slate-100 transition-all" href="https://forms.zohopublic.com/dentaldesignresearch/form/HowDentalProfessionalsReviewandShare3DFiles/formperma/zNU3udFpcp6E35BamMtxmgdaKVQYx0EmZbA2SeFLIoc" target="_blank" rel="noopener noreferrer">Share your experience <span class="sr-only">(opens Zoho Forms in a new tab)</span></a><p class="text-sm text-slate-300 mt-5">Interested in the findings? <a class="underline" href="#results">Subscribe for research updates</a>. Subscription is separate from the survey.</p></div><div class="survey-card-visual"><img src="./assets/images/survey-3d-sharing.webp" srcset="./assets/images/survey-3d-sharing-560.webp 560w, ./assets/images/survey-3d-sharing.webp 1000w" sizes="(max-width: 767px) calc(100vw - 6rem), 32vw" alt="" width="1000" height="563" loading="lazy" decoding="async"></div></article>
 <div class="flex flex-wrap justify-between items-end gap-4 mb-6"><div><h3 class="font-display text-2xl font-bold text-brand-dark dark:text-white">Topics in development</h3><p class="text-slate-600 dark:text-slate-400 mt-2">These surveys are being planned and are not yet open.</p></div><a class="text-primary font-bold hover:underline" href="#results">Get updates →</a></div>
 <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"><article class="bg-white dark:bg-slate-800 border border-brand-blue-soft dark:border-slate-700 rounded-2xl p-6"><p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Planned topic</p><h3 class="text-lg font-bold text-brand-dark dark:text-white mb-2">CAD Design Pricing and Turnaround Times</h3><p class="text-sm text-slate-600 dark:text-slate-400">Pricing, delivery expectations, rush work, and revisions.</p></article><article class="bg-white dark:bg-slate-800 border border-brand-blue-soft dark:border-slate-700 rounded-2xl p-6"><p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Planned topic</p><h3 class="text-lg font-bold text-brand-dark dark:text-white mb-2">File Sharing and Case Approval</h3><p class="text-sm text-slate-600 dark:text-slate-400">How teams exchange files, track versions, and approve designs.</p></article><article class="bg-white dark:bg-slate-800 border border-brand-blue-soft dark:border-slate-700 rounded-2xl p-6"><p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Planned topic</p><h3 class="text-lg font-bold text-brand-dark dark:text-white mb-2">Choosing Dental CAD Software</h3><p class="text-sm text-slate-600 dark:text-slate-400">Software choices, missing capabilities, and switching barriers.</p></article><article class="bg-white dark:bg-slate-800 border border-brand-blue-soft dark:border-slate-700 rounded-2xl p-6"><p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Planned topic</p><h3 class="text-lg font-bold text-brand-dark dark:text-white mb-2">Artificial Intelligence in Dental CAD</h3><p class="text-sm text-slate-600 dark:text-slate-400">AI use, review practices, and observed limitations.</p></article><article class="bg-white dark:bg-slate-800 border border-brand-blue-soft dark:border-slate-700 rounded-2xl p-6"><p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Planned topic</p><h3 class="text-lg font-bold text-brand-dark dark:text-white mb-2">Training in Digital Dentistry</h3><p class="text-sm text-slate-600 dark:text-slate-400">Learning priorities, formats, and professional development.</p></article><article class="bg-white dark:bg-slate-800 border border-brand-blue-soft dark:border-slate-700 rounded-2xl p-6"><p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Planned topic</p><h3 class="text-lg font-bold text-brand-dark dark:text-white mb-2">Finding and Evaluating CAD Designers</h3><p class="text-sm text-slate-600 dark:text-slate-400">How clinics and labs find and assess design partners.</p></article><article class="bg-white dark:bg-slate-800 border border-brand-blue-soft dark:border-slate-700 rounded-2xl p-6"><p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Planned topic</p><h3 class="text-lg font-bold text-brand-dark dark:text-white mb-2">Errors Between Scanning and Manufacturing</h3><p class="text-sm text-slate-600 dark:text-slate-400">Where rework occurs and how workflows can improve.</p></article><article class="bg-white dark:bg-slate-800 border border-brand-blue-soft dark:border-slate-700 rounded-2xl p-6"><p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Planned topic</p><h3 class="text-lg font-bold text-brand-dark dark:text-white mb-2">Developing a Digital Dental Laboratory</h3><p class="text-sm text-slate-600 dark:text-slate-400">Growth plans, capacity, investment, and support needs.</p></article></div></div></section>
 <section class="py-20 bg-background-light dark:bg-slate-900/50" id="collaboration">
@@ -309,7 +303,7 @@
 <details class="group bg-white dark:bg-slate-800 rounded-2xl border border-brand-blue-soft dark:border-slate-700" open="">
 <summary class="flex justify-between items-center p-6 cursor-pointer font-bold text-brand-dark dark:text-white list-none">
                     How is my data used?
-                    <span class="material-icons-round group-open:rotate-180 transition-transform">expand_more</span>
+                    <svg class="faq-chevron group-open:rotate-180 transition-transform" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
 </summary>
 <div class="px-6 pb-6 text-slate-600 dark:text-slate-400">
                     All survey responses are aggregated to identify trends. We do not sell individual data points or identifying information to third parties.
@@ -318,7 +312,7 @@
 <details class="group bg-white dark:bg-slate-800 rounded-2xl border border-brand-blue-soft dark:border-slate-700">
 <summary class="flex justify-between items-center p-6 cursor-pointer font-bold text-brand-dark dark:text-white list-none">
                     Who is funding this research?
-                    <span class="material-icons-round group-open:rotate-180 transition-transform">expand_more</span>
+                    <svg class="faq-chevron group-open:rotate-180 transition-transform" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
 </summary>
 <div class="px-6 pb-6 text-slate-600 dark:text-slate-400">
                     Dental Design Research is an independent initiative focused on understanding digital dentistry workflows. Contact us with questions about the project.
@@ -327,7 +321,7 @@
 <details class="group bg-white dark:bg-slate-800 rounded-2xl border border-brand-blue-soft dark:border-slate-700">
 <summary class="flex justify-between items-center p-6 cursor-pointer font-bold text-brand-dark dark:text-white list-none">
                     When will the results be available?
-                    <span class="material-icons-round group-open:rotate-180 transition-transform">expand_more</span>
+                    <svg class="faq-chevron group-open:rotate-180 transition-transform" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
 </summary>
 <div class="px-6 pb-6 text-slate-600 dark:text-slate-400">
                     Results are in preparation. We will share updates as findings become available; a publication date has not yet been announced.
@@ -342,7 +336,7 @@
 <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
 <div class="col-span-1 md:col-span-2">
 <div class="flex items-center gap-2 mb-6">
-<span class="material-icons-round text-primary text-3xl">biotech</span>
+<img src="./assets/images/favicon.svg" alt="" width="32" height="32" loading="lazy">
 <span class="font-display font-bold text-xl tracking-tight">Dental Design Research</span>
 </div>
 <p class="text-slate-400 max-w-sm">
@@ -350,12 +344,12 @@
                 </p>
 </div>
 <div>
-<h4 class="font-bold mb-6 text-slate-200">Contact</h4>
+<h2 class="font-bold mb-6 text-slate-200">Contact</h2>
             <p class="mb-3"><a class="text-slate-300 hover:text-primary transition-colors" href="contact.html">Contact us</a></p>
 <a class="text-slate-400 hover:text-primary transition-colors" href="mailto:info@dentaldesignresearch.com">info@dentaldesignresearch.com</a>
 </div>
 <div>
-<h4 class="font-bold mb-6 text-slate-200">Legal</h4>
+<h2 class="font-bold mb-6 text-slate-200">Legal</h2>
 <ul class="space-y-3 text-slate-400 text-sm">
 <li><a class="hover:text-primary" href="privacy-policy.html">Privacy Policy</a></li>
 <li><a class="hover:text-primary" href="terms-of-service.html">Terms of Service</a></li>
