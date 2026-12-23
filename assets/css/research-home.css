@@ -79,3 +79,10 @@
   .research-home nav a[href="#survey"] { padding-left: .75rem; padding-right: .75rem; }
 }
 @media (prefers-reduced-motion: reduce) { .research-home *, .research-home *::before, .research-home *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+/* Keep the reCAPTCHA badge clear of the Brevo chat launcher on small screens. */
+@media (max-width: 1199px) {
+  .grecaptcha-badge { bottom: 90px !important; }
+  #brevo-conversations.brevo-conversations--mobile-widget:not(.brevo-conversations--expanded) .brevo-conversations__iframe-wrapper {
+    box-shadow: none !important;
+  }
+}
