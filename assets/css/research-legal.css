@@ -1,0 +1,31 @@
+.research-legal { color: #455e70; background: #f7fafc; }
+.research-legal nav { background: rgba(250, 253, 255, .94); border-color: #d9eaf4; }
+.research-legal nav a[href="index.html#survey"] { background: #368fc4; }
+.research-legal .hero-gradient { background: #e7f2f9; }
+.research-legal .dental-waves { opacity: .045; }
+.research-legal h1, .research-legal h2, .research-legal h3 { letter-spacing: -.035em; }
+.research-legal h1, .research-legal h2, .research-legal h3 { color: #1f3b52; }
+.research-legal main, .research-legal > section + section { background: #f7fafc; }
+.research-legal .prose { max-width: none; line-height: 1.75; }
+.research-legal .prose h2 { margin-top: 2.25rem; }
+.research-legal .prose a, .research-legal section a:not(nav a) { color: #287eb2; }
+.research-legal a:focus-visible { outline: 3px solid #237eb5; outline-offset: 3px; }
+.faq-content { padding: 4rem 1rem 5rem; }
+.faq-container { max-width: 50rem; margin: 0 auto; }
+.faq-intro { margin-bottom: 2rem; line-height: 1.7; }
+.faq-content a { color: #287eb2; font-weight: 600; text-decoration: underline; text-underline-offset: .15em; }
+.faq-list { display: grid; gap: .9rem; }
+.faq-list details { background: #fff; border: 1px solid #d9eaf4; border-radius: 1rem; box-shadow: 0 8px 30px rgba(31,60,85,.04); }
+.faq-list summary { position: relative; cursor: pointer; padding: 1.3rem 3.25rem 1.3rem 1.4rem; color: #1f3b52; font-weight: 700; list-style: none; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: '+'; position: absolute; right: 1.4rem; top: 1rem; color: #318dc4; font-size: 1.5rem; }
+.faq-list details[open] summary::after { content: '−'; }
+.faq-list summary:focus-visible { outline: 3px solid #237eb5; outline-offset: 3px; border-radius: 1rem; }
+.faq-list details p { margin: 0; padding: 0 1.4rem 1.4rem; line-height: 1.7; }
+.faq-contact { margin-top: 2rem; padding: 2rem; background: #e7f2f9; border-radius: 1rem; }
+.faq-contact h2 { margin: 0 0 .5rem; font-size: 1.4rem; font-weight: 700; }
+.faq-contact p { margin: 0 0 1rem; }
+@media (max-width: 767px) {
+  .research-legal nav .font-display { font-size: 1rem; line-height: 1.15; }
+  .research-legal .hero-gradient { padding-top: 4rem; padding-bottom: 4rem; }
+}

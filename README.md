@@ -73,3 +73,14 @@ For questions or research inquiries, please contact:
 Content and materials in this repository are provided for informational and research purposes only.  
 All rights reserved.
 
+
+## Local styles and assets
+
+The site serves its fonts, background image, Tailwind CSS, and Brevo form stylesheet from `assets/`. After changing Tailwind classes in an HTML file, rebuild the committed CSS with:
+
+```sh
+npm ci
+npm run build:css
+```
+
+The Brevo form and chat, Google Analytics, and reCAPTCHA still require their respective external services. Font license files are in `assets/fonts/`.
